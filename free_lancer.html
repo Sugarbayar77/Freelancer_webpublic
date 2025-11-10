@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreelanceConnect | Find Freelancers & Clients</title>
+    <link rel="stylesheet" href="free_lancer_style.css">
+</head>
+<body>
+    <!-- HEADER / NAVIGATION -->
+    <header class="navbar">
+        <div class="logo">Freelance<span>Connect</span></div>
+        <nav>
+            <ul>
+                <li><a href="#" class="freelancer-workers" ></a>Aжил &#8595</li>
+                <li><a href="#" class="for-freelancers" ></a>Үйлчилгээ</li>
+                <li><a href="#" class="signup-btn" ></a>Уралдаан</li>
+                <li><a href="#" class="login-btn" ></a>Нэвтрэх</li>
+                <li><a href="#" class="signup-btn" ></a>Бүртгүүлэх</li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- SEARCH SECTION -->
+    <section class="search">
+        <div class="search-bar">
+            <div class="search-section">
+                <h4>Ажил/Үйлчилгээ</h4>
+                <p>Хайх зүйлээ оруулах</p>
+            </div>
+        <div class="search-section">
+            <h4>Төрөл</h4>
+            <p>Төрөл заах</p>
+        </div>
+        <div class="search-section">
+            <h4>Хугацаа</h4>
+            <p>Хугацаа заах</p>
+        </div>
+        <button class="search-btn">
+            <i>🔍</i>
+        </button>
+        </div>
+    </section>
+
+    <div class="glass-radio-group">
+        <input type="radio" name="plan" id="glass-silver" checked="" />
+        <label for="glass-silver"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase-business-icon lucide-briefcase-business"><path d="M12 12h.01"/><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M22 13a18.15 18.15 0 0 1-20 0"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg>Ажил</label>
+
+        <input type="radio" name="plan" id="glass-gold" />
+        <label for="glass-gold"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe-icon lucide-globe"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>Үйлчилгээ</label>
+
+        <input type="radio" name="plan" id="glass-platinum" />
+        <label for="glass-platinum"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trophy-icon lucide-trophy"><path d="M10 14.66v1.626a2 2 0 0 1-.976 1.696A5 5 0 0 0 7 21.978"/><path d="M14 14.66v1.626a2 2 0 0 0 .976 1.696A5 5 0 0 1 17 21.978"/><path d="M18 9h1.5a1 1 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"/><path d="M6 9H4.5a1 1 0 0 1 0-5H6"/></svg> Уралдаан</label>
+
+        <div class="glass-glider"></div>
+    </div>
+
+    <!-- FEATURED JOBS SECTION -->
+    <section class="featured-jobs">
+        <div class="container">
+            <h2>Онцлох Ажлын Байрнууд</h2>
+            
+            <div class="cards-wrapper">
+                <button class="nav-btn prev" id="prevBtn" title="Өмнөх">
+                    <span aria-hidden="true" class="circle">
+                        <span class="icon arrow"></span>
+                    </span>
+                </button>
+                
+                <div class="cards-container" id="cardsContainer">
+                    <!-- Cards will be added here dynamically -->
+                </div>
+                
+                <button class="nav-btn next visible" id="nextBtn" title="Дараах">
+                    <span aria-hidden="true" class="circle">
+                        <span class="icon arrow"></span>
+                    </span>
+                </button>
+                
+                <button class="learn-more-btn simple" id="learnMoreBtn">
+                    <span aria-hidden="true" class="circle">
+                        <span class="button-text">Үргэлжлүүлэх</span>
+                        <span class="icon arrow"></span>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <script src="gooey-nav.js"></script>
+    <section class="featured-jobs">
+        <div class="container">
+            <h2>Онцлох Ажлын Байрнууд</h2>
+            
+            <div class="cards-wrapper">
+                <button class="nav-btn prev" id="prevBtn" title="Өмнөх">
+                    <span aria-hidden="true" class="circle">
+                        <span class="icon arrow"></span>
+                    </span>
+                </button>
+                
+                <div class="cards-container" id="cardsContainer">
+                    <!-- Cards will be added here dynamically -->
+                </div>
+                
+                <button class="nav-btn next visible" id="nextBtn" title="Дараах">
+                    <span aria-hidden="true" class="circle">
+                        <span class="icon arrow"></span>
+                    </span>
+                </button>
+                
+                <button class="learn-more-btn simple" id="learnMoreBtn">
+                    <span aria-hidden="true" class="circle">
+                        <span class="button-text">Үргэлжлүүлэх</span>
+                        <span class="icon arrow"></span>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </section>
+    <script src="jobs-section.js"></script>
+</body>
+</html>
